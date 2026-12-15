@@ -77,13 +77,6 @@ To run any of the modules locally:
 
 ---
 
-## 💡 Recommended GitHub Repository Topics
-
-When uploading this repository to GitHub, consider adding the following tags/topics to showcase your portfolio:
-`react` `reactjs` `javascript` `portfolio` `hooks` `redux` `firebase` `react-router` `jest` `sass` `frontend`
-
----
-
 ## 👤 Author
 
 Developed by **Lucas Andrada**  
